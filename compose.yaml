@@ -1,0 +1,7 @@
+﻿services:
+  paczkoranking:
+    image: paczkoranking
+    build:
+      context: .
+      dockerfile: Dockerfile
+
